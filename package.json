@@ -1,0 +1,28 @@
+{
+  "name": "college",
+  "version": "1.0.0",
+  "description": "jss college  idea",
+  "homepage": "https://github.com/kashimahtta/jss-college-clone#readme",
+  "bugs": {
+    "url": "https://github.com/kashimahtta/jss-college-clone/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kashimahtta/jss-college-clone.git"
+  },
+  "license": "ISC",
+  "author": "kashi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "type": "module",
+    "start": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.17.2",
+    "nodemon": "^3.1.11",
+    "sequelize": "^6.37.7"
+  },
+  "devDependencies": {}
+}
